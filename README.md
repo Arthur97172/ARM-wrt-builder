@@ -94,7 +94,7 @@
 |:------------------------:|:----:|:------------------------:|:-----:|:------------------------:|:------:|
 | Amlogic          | ✅   | Argon        | ✅    | Bandix-plus    |  ✅     |
 | Clashoo              |  ✅   | Daede                    |  ✅     | Lucky                | ✅      |
-| MosDNS              |  ✅   | Netwizard                   |  ✅     | Nikki            | ✅       |
+| MosDNS              |  ✅   | Adguardhome                    |  ✅     | Nikki            | ✅       |
 | Openclash              |  ✅   | Partexp                    |  ✅     | Poweroff           | ✅       |
 | Rtp2httpd              |  ✅   | Tailscale                    |  ✅      | Tasks           | ✅        |
 | Passwall              |  ✅   | Smartnetpilot                    |  ✅      | Substore            | ✅       |
